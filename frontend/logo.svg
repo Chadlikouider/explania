@@ -1,0 +1,119 @@
+<svg
+  width="160"
+  height="160"
+  viewBox="0 0 160 160"
+  xmlns="http://www.w3.org/2000/svg"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Explania Logo</title>
+  <desc id="desc">
+    Rounded chat bubble with an open book and a small spark, representing friendly explanations.
+  </desc>
+
+  <!-- Background circle -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6C63FF"/>
+      <stop offset="100%" stop-color="#46C2FF"/>
+    </linearGradient>
+  </defs>
+
+  <circle
+    cx="80"
+    cy="80"
+    r="70"
+    fill="url(#bgGradient)"
+  />
+
+  <!-- Chat bubble body -->
+  <path
+    d="M40 54
+       Q40 40 54 40
+       H106
+       Q120 40 120 54
+       V92
+       Q120 106 106 106
+       H80
+       L66 118
+       Q64 120 62 118
+       L58 106
+       H54
+       Q40 106 40 92
+       Z"
+    fill="#FFFFFF"
+  />
+
+  <!-- Open book inside bubble -->
+  <!-- Left page -->
+  <path
+    d="M58 56
+       H77
+       Q80 56 80 59
+       V93
+       Q80 90 77 90
+       H61
+       Q58 90 56 92
+       V59
+       Q56 56 58 56
+       Z"
+    fill="#F3F6FF"
+  />
+
+  <!-- Right page -->
+  <path
+    d="M83 56
+       H102
+       Q104 56 104 59
+       V92
+       Q102 90 99 90
+       H83
+       Q80 90 80 93
+       V59
+       Q80 56 83 56
+       Z"
+    fill="#EEF3FF"
+  />
+
+  <!-- Page lines -->
+  <g stroke="#B3C0FF" stroke-width="1.4" stroke-linecap="round">
+    <line x1="61" y1="63" x2="75" y2="63"/>
+    <line x1="61" y1="69" x2="75" y2="69"/>
+    <line x1="61" y1="75" x2="73" y2="75"/>
+
+    <line x1="85" y1="63" x2="99" y2="63"/>
+    <line x1="85" y1="69" x2="99" y2="69"/>
+    <line x1="87" y1="75" x2="99" y2="75"/>
+  </g>
+
+  <!-- Spark of insight above the book -->
+  <g transform="translate(80 50)">
+    <!-- Glow circle -->
+    <circle
+      cx="0"
+      cy="-10"
+      r="7"
+      fill="#FFE66D"
+      opacity="0.9"
+    />
+    <!-- Rays -->
+    <g stroke="#FFD54A" stroke-width="2" stroke-linecap="round">
+      <line x1="0" y1="-22" x2="0" y2="-18"/>
+      <line x1="10" y1="-16" x2="7" y2="-13"/>
+      <line x1="-10" y1="-16" x2="-7" y2="-13"/>
+      <line x1="11" y1="-4" x2="7" y2="-6"/>
+      <line x1="-11" y1="-4" x2="-7" y2="-6"/>
+    </g>
+  </g>
+
+  <!-- Subtle shadow under bubble tail for friendliness -->
+  <ellipse
+    cx="70"
+    cy="122"
+    rx="16"
+    ry="4"
+    fill="#000000"
+    opacity="0.08"
+  />
+</svg>
+
