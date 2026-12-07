@@ -1,3 +1,7 @@
+<div align="center" style="text-align: center;">
+  <img src="assets/logo.png" alt="Explania" width="420" style="display: inline-block; position: relative; left: 28px;">
+</div>
+
 # Explania
 
 A local library for arXiv papers. Search, save, read, and ask an LLM about a paper. One FastAPI process serves the API and the UI at [http://localhost:8000](http://localhost:8000).
