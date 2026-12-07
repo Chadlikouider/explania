@@ -1,5 +1,5 @@
 <div align="center" style="text-align: center;">
-  <img src="assets/logo.png" alt="Explania" width="420" style="display: inline-block; position: relative; left: 28px;">
+  <img src="assets/logo.png" alt="Explania" width="900">
 </div>
 
 # Explania
